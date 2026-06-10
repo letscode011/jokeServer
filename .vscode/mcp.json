@@ -1,0 +1,8 @@
+{
+    "servers": {
+        "jokeserver": {
+            "command": "uv",
+            "args": ["run", "--with", "fastmcp", "python", "jokes.py"]
+        }
+    }
+}
